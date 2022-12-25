@@ -9,6 +9,6 @@
 # 3) Behavioural
     They deal with how classes & objects interact or communicate with each    other
 
-* [[creationalDesignPatterns]]
-* [[structuralDesignPatterns]]
-* [[behaviouralDesignPatterns]]
+* [[CreationalDesignPatterns]]
+* [[StructuralDesignPatterns]]
+* [[BehaviouralDesignPatterns]]

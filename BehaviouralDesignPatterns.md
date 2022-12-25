@@ -1,7 +1,7 @@
 Behavioural
 They deal with how classes and objects interact with each other
 
-* [[Chain of Responsiblity]]
+* [[Chain_Of_Responsibility]]
 * [[Command]]
 * [[Interpreter]]
 * [[Mediator]]
