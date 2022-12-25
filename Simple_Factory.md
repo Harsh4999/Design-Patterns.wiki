@@ -17,5 +17,5 @@
 * It can also be a simple static method in the same class
 * Simple factory can also use builder to create the class
 * Eg: NumberFormat class
-
+* Example code [here](https://github.com/Harsh4999/Design-Patterns/tree/master/src/design/patterns/creational/simpleFactory)
 
