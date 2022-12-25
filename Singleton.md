@@ -34,7 +34,7 @@
        
 * Using eager init is most simple but if we want to consider on startup time to be less try to avoid it
 * Eg: Runtime class in java
-
+* Example code [here](https://github.com/Harsh4999/Design-Patterns/tree/master/src/design/patterns/creational/singleton)
 ## Pitfall
 * They can deceive you about true dependencies since they are available globally accessible its easy to miss dep
 * Difficult to test
