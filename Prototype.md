@@ -23,3 +23,4 @@
 * Its usefull when we have a large object
 * Prototype registry is a class in which we can register the main instance of the prototype and later on from registry we can clone the prototype
 * Eg: Object.clone()
+* Example code [here](https://github.com/Harsh4999/Design-Patterns/tree/master/src/design/patterns/creational/prototype)
