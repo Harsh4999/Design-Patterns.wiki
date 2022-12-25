@@ -51,7 +51,7 @@
     * String builder (Its not 100% builder pattern as builder should always allow us to build target with same steps everytime)
     * Calendar builder 
 
-
+* Example code [here](https://github.com/Harsh4999/Design-Patterns/tree/master/src/design/patterns/creational/builder)
 ## Pitfalls
 * Method chaining may be confusing
 * Possiblity of partially initialized object
