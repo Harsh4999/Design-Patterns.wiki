@@ -1,4 +1,5 @@
 Interpreter
+
 ##USE
 - We use interpreter when want to process a simple language with rules or grammar
 - Allows us to represent the rules of language or grammar in a ds and then interpret.

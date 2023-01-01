@@ -7,4 +7,6 @@ They deal with how classes and objects interact with each other
 * [[Mediator]]
 * [[Iterator]]
 * [[Momento]]
-* 
+* [[Observer]]
+* [[State]]
+* [[Strategy]]
